@@ -1,0 +1,16 @@
+<!doctype html><html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>YANGIYIL</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"></head><body>
+<div id="snow" aria-hidden="true"></div>
+<header><a class="logo" href="#home">🎄 YANGIYIL</a><button id="burger" aria-label="Menu">☰</button>
+<nav><a href="#home" data-t="home"></a><a href="#shop" data-f="tree" data-t="trees"></a><a href="#shop" data-f="toy" data-t="toys"></a><a href="#sale" data-t="sale"></a><a href="#about" data-t="about"></a><a href="#contact" data-t="contact"></a></nav>
+<div class="tools"><button id="find" aria-label="Search">🔍</button><select id="lang" aria-label="Language"><option value="uz">🇺🇿 O‘z</option><option value="ru">🇷🇺 Ру</option><option value="en">🇬🇧 En</option></select><button id="theme" aria-label="Theme">🌓</button><button id="cartBtn">🛒 <b id="count">0</b></button></div></header>
+<main><section id="home" class="hero"><div><h1 data-t="h1"></h1><p data-t="sub"></p><a class="btn" href="#shop" data-t="buyNow"></a> <a class="btn ghost" href="#shop" data-t="view"></a></div><div class="trio"><img src="assets/images/photo_31.jpg" alt=""><img src="assets/images/photo_23.jpg" alt=""><img src="assets/images/photo_27.jpg" alt=""></div></section>
+<div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<section id="tiles"></section>
+<section id="shop"><div class="filters"><input id="q" type="search"><select id="cat"></select><select id="sort"></select></div><p class="note" data-t="priceNote"></p><div id="grid"></div></section>
+<section id="sale"><h2 data-t="sale"></h2><p data-t="noSale"></p></section>
+<section id="about"><h2 data-t="about"></h2><p data-t="aboutText"></p></section></main>
+<footer id="contact"><b class="logo">🎄 YANGIYIL</b><p data-t="aboutText"></p><p id="cats"></p><h3 data-t="contact"></h3><p id="links"></p><small>© 2026 YANGIYIL</small></footer>
+<dialog id="info"></dialog>
+<dialog id="cart"><button class="x">✕</button><h2 data-t="cart"></h2><div id="items"></div><h3 id="total"></h3>
+<form id="order"><input name="name" required minlength="3" maxlength="80"><input name="phone" required type="tel" pattern="\+?[0-9 \(\)\-]{9,20}"><input name="address" required minlength="5" maxlength="200"><textarea name="note" maxlength="300"></textarea><button class="btn" data-t="confirm"></button></form><p id="msg" role="status"></p></dialog>
+<script src="catalog.js"></script><script src="script.js"></script></body></html>
